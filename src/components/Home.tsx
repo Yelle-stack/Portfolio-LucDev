@@ -15,7 +15,7 @@ const Home = () => {
         avec 5 ans d'expérience, utilisant React <br /> et Node.js.
         Contactez-moi si vous avez besoin de mes services.
        </p>
-       <a href="" className='btn btn-accent md:w-fit'>
+       <a href="mailto:lucdev@gmail.com" className="btn btn-accent md:w-fit">
          <Mail className='w-5 h-5'/>
          Contactez-moi
        </a>
@@ -23,10 +23,10 @@ const Home = () => {
       </div>
 
       <div className='md:ml-60'>
-        <img src={img} alt="" className='w-96 h-96 object-cover border-8 border-accent shadow-xl'
-        style={{
-            borderRadius : "30% 70% 70% 30% / 67% 62% 38% 33%"
-        }} />
+        <img src={img} alt="Portrait de Lucdev, développeur fullstack"
+             width={384} height={384} fetchPriority="high"
+             className="w-72 h-72 md:w-96 md:h-96 object-cover border-8 border-accent shadow-xl"
+             style={{ borderRadius: "30% 70% 70% 30% / 67% 62% 38% 33%" }} />
       </div>
     </div>
   )
