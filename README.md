@@ -1,33 +1,64 @@
 # Lucdev Portfolio
-Lucdev Portfolio est un portfolio interactif et moderne développé en React, TypeScript et Vite. Il présente les compétences, expériences et projets d’un développeur fullstack.
 
-## 🎨 Captures d’écran
+Portfolio interactif, moderne et responsive d'un développeur fullstack. Il présente les compétences, les expériences et les projets, sur mobile, tablette et ordinateur.
 
-![image alt](https://github.com/Yelle-stack/Portfolio-LucDev/blob/4270cf29481ee41851cfb037c45b1d51034abe00/homepage.png)
-## 🛠️ Technologies utilisées
-React – Frontend moderne et réactif
+🌐 **[Voir la démo en ligne](https://luc-dev.netlify.app)**
 
-TypeScript – Typage statique pour plus de sécurité
+![Page d'accueil du portfolio](./homepage.png)
 
-Vite – Bundler rapide et performant
+## ✨ Fonctionnalités
 
-Tailwind CSS + DaisyUI – Design responsive et composants UI
+- **Accueil** : présentation et moyens de contact
+- **À propos** : compétences et centres d'intérêt
+- **Expériences** : entreprises et rôles occupés
+- **Projets** : images, technologies utilisées et liens vers la démo et GitHub
+- **Footer** : liens vers les réseaux sociaux
+- **Responsive** : adapté au mobile, à la tablette et au desktop
 
-Lucide React – Icônes pour l’interface utilisateur
+## 🛠️ Technologies
 
-Node.js – Backend léger si nécessaire
+| Technologie | Rôle |
+|---|---|
+| [React](https://react.dev) | Interface utilisateur |
+| [TypeScript](https://www.typescriptlang.org) | Typage statique |
+| [Vite](https://vitejs.dev) | Outil de build et serveur de développement |
+| [Tailwind CSS](https://tailwindcss.com) + [DaisyUI](https://daisyui.com) | Design et composants UI |
+| [Lucide React](https://lucide.dev) | Icônes |
+| [Netlify](https://www.netlify.com) | Hébergement |
 
-## 🖼️ Fonctionnalités
-Section Accueil avec présentation et contact
+## 🚀 Lancer le projet en local
 
-Section À propos avec compétences et passions
+```bash
+# 1. Cloner le dépôt
+git clone https://github.com/Yelle-stack/Portfolio-LucDev.git
+cd Portfolio-LucDev
 
-Section Expériences avec entreprises et rôles passés
+# 2. Installer les dépendances
+npm install
 
-Section Projets avec images, technologies et liens Demo/GitHub
+# 3. Lancer le serveur de développement
+npm run dev
+```
 
-Section Footer avec réseaux sociaux
+Le site est alors disponible sur `http://localhost:5173`.
 
-Design responsive pour mobile, tablette et desktop
+Pour générer la version de production :
 
-🌐 **Live Demo** : [Lucdev Portfolio](https://luc-dev.netlify.app)
+```bash
+npm run build
+npm run preview
+```
+
+## 📁 Structure du projet
+
+```
+src/
+├── components/   # Sections et composants réutilisables
+├── assets/       # Images et ressources
+├── App.tsx
+└── main.tsx
+```
+
+## 📬 Contact
+
+Une question ou une proposition ? Passe par le formulaire ou les liens du site : [luc-dev.netlify.app](https://luc-dev.netlify.app).
